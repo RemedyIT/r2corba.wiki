@@ -1,6 +1,6 @@
 Welcome to the r2corba wiki!
 
-## [[Programmers Guide|ProgGuide]]
+## [[Programmers Guide|Programmers-Guide]]
 
 ## [[Testimonials|Testimonials]]
 
