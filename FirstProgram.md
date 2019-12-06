@@ -16,7 +16,7 @@ Next is the first step of any CORBA application: define your IDL.
 
 ### Define your IDL
 
-As with any CORBA application we ﬁrst have to deﬁne our IDL interface(s). We are going to implement the Echo example using Ruby, so we deﬁne an interface with an `echo_string()` method to retrieve an 'echoed' copy of the input string and a `shutdown()1 method to shutdown the server.
+As with any CORBA application we ﬁrst have to deﬁne our IDL interface(s). We are going to implement the Echo example using Ruby, so we deﬁne an interface with an `echo_string()` method to retrieve an 'echoed' copy of the input string and a `shutdown()` method to shutdown the server.
 
 ```idl
 /// Put the interfaces in a module, to avoid global namespace pollution
