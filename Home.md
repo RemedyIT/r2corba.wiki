@@ -1,5 +1,7 @@
 Welcome to the r2corba wiki!
 
+## [[Installing R2CORBA|InstallR2CORBA]]
+
 ## [[Programmers Guide|Programmers-Guide]]
 
 ## [[Testimonials|Testimonials]]
