@@ -82,9 +82,9 @@ h2. Building R2CORBA
 
 In case you downloaded an R2CORBA source package "here":https://github.com/RemedyIT/r2corba/releases and want to install for a Ruby MRI platform you need to explicitly build and install R2CORBA as described below in the [[InstallR2CORBA#Building-from-source|Building from source]] paragraph.
 
-In case you want to build the JRuby version of R2CORBA skip to the [[InstallR2CORBA#Building-JRuby-R2CORBA|Building JRuby R2CORBA]] paragraph.
+In case you want to build the JRuby version of R2CORBA skip to the "Building JRuby R2CORBA":https://github.com/RemedyIT/r2corba/wiki/InstallR2CORBA#building-jruby-r2corba paragraph.
 
-Alternatively you could also install the source-only Gem ("Ruby" platform) and customize the automatic build process by providing specific build options to the @gem install@ command. This is described in the [[InstallR2CORBA#Custom-Gem-installation|Custom Gem installation]] paragraph.
+Alternatively you could also install the source-only Gem ("Ruby" platform) and customize the automatic build process by providing specific build options to the @gem install@ command. This is described in the "Custom Gem installation":https://github.com/RemedyIT/r2corba/wiki/InstallR2CORBA#custom-gem-installation paragraph.
 
 *IMPORTANT*: As described above RIDL is not included in any R2CORBA distribution packages anymore. The R2CORBA Gem lists the RIDL Gem as a dependency and will therefor automatically install the RIDL Gem as well. When building from a source package you will have to install RIDL yourself. 
 The way to do this is to install the RIDL Gem (see "RIDL":https://github.com/RemedyIT/ridl).
@@ -93,7 +93,7 @@ h3. Building from source
 
 In case you need or want to build R2CORBA for MRI/TAO from source you will need:
 * a supported C/C++ compiler (Windows:MingW-W64 x86_64 or i686 GCC >= 4.7.0; Linux:GCC 3.2+)
-* a Perl interpreter (needed for makefile generation with the TAO MPC tool)
+* a perl interpreter (needed for makefile generation with the TAO MPC tool)
 * some other tools depending on your platform (see below)
 
 In all cases make sure to carefully read the INSTALL (source:INSTALL) file to get the very latest information. The INSTALL file will be unpacked in the root of the R2CORBA directory.
