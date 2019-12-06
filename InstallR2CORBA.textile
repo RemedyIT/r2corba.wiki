@@ -26,7 +26,7 @@ If you have successfully installed the R2CORBA Gem you can skip to the [[Your Fi
 
 h4. Windows and R2CORBA Gem
 
-The most used Windows Ruby MRI distribution is the "Ruby One-click Installer":http://rubyinstaller.org.
+The most used Windows Ruby MRI distribution is the "Ruby One-click Installer":https://rubyinstaller.org.
 Unfortunately this distribution since some time adds a platform specific check for installation of native extension gems requiring the installation of the RubyInstaller Devkit irrespective if these gems actually require that development kit or not.
 
 To prevent R2CORBA users to have to install the actual RubyInstaller Devkit, R2CORBA provides a very small plugin gem that can be *temporarily* installed to allow installing the R2CORBA native extension without the need for the complete Devkit.
@@ -201,7 +201,7 @@ $ sudo rake install
 
 h4. Building on Windows
 
-For generating make files using the MPC tool an installed Perl is required. For Windows we recommend "ActiveState Perl":http://www.activestate.com.
+For generating make files using the MPC tool an installed Perl is required. For Windows we recommend "ActiveState Perl":https://www.activestate.com.
 
 Additionally you will need a GNU @make@ tool as well as a set of unix-style tools like @rm@, @cp@ and others. These can be acquired from the MingW32/MSYS project (do not install compilers or Perl). Alternatively you can download a preselected subset "here":http://download.remedy.nl/idl2c++11/MingW.zip.
 
@@ -213,16 +213,16 @@ Be aware that this is not a well tested setup variant.
 h3. Building JRuby R2CORBA
 
 Since this variant of R2CORBA uses the Java based, platform independent, JacORB CORBA ORB implementation there is no need to build JacORB from sources ourselves for any platform we are using to install R2CORBA on.
-For this reason the @rake configure@ command does not provide support for building JacORB from source but rather relies on the availability of a binary JacORB distribution. If the user has a specific need requiring him/her to build JacORB from source we assume the user is also are well aware of how such a thing must be accomplished and we refer to their own expertise as well as the "JacORB website":http://www.jacorb.org for details.
+For this reason the @rake configure@ command does not provide support for building JacORB from source but rather relies on the availability of a binary JacORB distribution. If the user has a specific need requiring him/her to build JacORB from source we assume the user is also are well aware of how such a thing must be accomplished and we refer to their own expertise as well as the "JacORB website":https://www.jacorb.org/ for details.
 
 To install R2CORBA for JRuby you will need at least:
-* JRuby (obviously) 1.5.0+ (download the latest version from the "JRuby site":http://www.jruby.org).
+* JRuby (obviously) 1.5.0+ (download the latest version from the "JRuby site":https://www.jruby.org).
 * Java JRE or JDK 1.5+ (OpenJDK 1.6+ is also supported)
 
 h4. Installing JRuby R2CORBA
 
 Download the latest R2CORBA source package from the "File section":https://github.com/RemedyIT/r2corba/releases and unpack at a location of your choice.
-Next we need a binary distribution of JacORB (check the documentation included with R2CORBA for supported versions) for which the simplest option is to download a binary distribution archive from the "JacORB site":http://www.jacorb.org.
+Next we need a binary distribution of JacORB (check the documentation included with R2CORBA for supported versions) for which the simplest option is to download a binary distribution archive from the "JacORB website":https://www.jacorb.org/.
 Create a @jacorb@ directory under the directory created from the unpacked R2CORBA archive and unpack the downloaded JacORB archive there creating @bin@, @lib, @etc@ and other subdirectories.
 
 After unpacking the archives move to the unpacked R2CORBA directory.
