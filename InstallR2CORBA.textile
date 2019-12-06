@@ -1,14 +1,10 @@
-{{>toc}}
-
 h1. Installing R2CORBA
 
 h2. Getting R2CORBA
 
 To install R2CORBA you first have to get the software somewhere.
 
-As of version 1.4.1 the distribution packages as well as the installation and build procedures have changed. You can find the 'old' instructions for previous versions [[R2CPG_Ch2_IR_old|here]]. Distribution of RPM packages through OBS has been discontinued.
-
-R2CORBA is currently distributed as a Ruby Gem through the Rubygems.org repository as well as source packages downloadable "here":http://osportal.remedy.nl:/projects/r2corba/files. Both distribution packages do not include the RIDL compiler frontend code anymore as this has been split off as a separate component/product being used by multiple IDL compiler projects. RIDL is distributed as a Ruby Gem (see also [[ridl:RIDL]]).
+R2CORBA is currently distributed as a Ruby Gem through the Rubygems.org repository as well as source packages downloadable "here":https://github.com/RemedyIT/r2corba/releases. Both distribution packages do not include the RIDL compiler frontend code anymore as this has been split off as a separate component/product being used by multiple IDL compiler projects. RIDL is distributed as a Ruby Gem ("see also":https://github.com/RemedyIT/ridl).
 
 h3. Installing R2CORBA Gem
 
@@ -26,7 +22,7 @@ For the JRuby platform the Gem installs the required JacORB binaries, for the Wi
 
 The installed ORB binaries are installed locally with respect to the installed R2CORBA Gem (whether the Gem is system - or user installed) and should in no way conflict with any system installed ORB binaries.
 
-If you have successfully installed the R2CORBA Gem you can skip to the [[Your very first R2CORBA program]] paragraph.
+If you have successfully installed the R2CORBA Gem you can skip to the [[Your First Program|FirstProgram]] page.
 
 h4. Windows and R2CORBA Gem
 
@@ -84,11 +80,11 @@ Finished tests in 31.667355s, 1.0421 tests/s, 0.0000 assertions/s.
 
 h2. Building R2CORBA
 
-In case you downloaded an R2CORBA source package "here":http://osportal.remedy.nl:/projects/r2corba/files and want to install for a Ruby MRI platform you need to explicitly build and install R2CORBA as described below in the [[R2CPG_Ch2_IR#Building-from-source|Building from source]] paragraph.
+In case you downloaded an R2CORBA source package "here":https://github.com/RemedyIT/r2corba/releases and want to install for a Ruby MRI platform you need to explicitly build and install R2CORBA as described below in the [[InstallR2CORBA#Building-from-source|Building from source]] paragraph.
 
-In case you want to build the JRuby version of R2CORBA skip to the [[R2CPG_Ch2_IR#Building-JRuby-R2CORBA|Building JRuby R2CORBA]] paragraph.
+In case you want to build the JRuby version of R2CORBA skip to the [[InstallR2CORBA#Building-JRuby-R2CORBA|Building JRuby R2CORBA]] paragraph.
 
-Alternatively you could also install the source-only Gem ("Ruby" platform) and customize the automatic build process by providing specific build options to the @gem install@ command. This is described in the [[R2CPG_Ch2_IR#Custom-Gem-installation|Custom Gem installation]] paragraph.
+Alternatively you could also install the source-only Gem ("Ruby" platform) and customize the automatic build process by providing specific build options to the @gem install@ command. This is described in the [[InstallR2CORBA#Custom-Gem-installation|Custom Gem installation]] paragraph.
 
 *IMPORTANT*: As described above RIDL is not included in any R2CORBA distribution packages anymore. The R2CORBA Gem lists the RIDL Gem as a dependency and will therefor automatically install the RIDL Gem as well. When building from a source package you will have to install RIDL yourself. 
 The way to do this is to install the RIDL Gem (see [[ridl:RIDL]]).
@@ -153,7 +149,7 @@ You can uninstall an R2CORBA version installed through @rake install@ using the 
 <pre>
 $ rake uninstall
 </pre>
-under the condition that the installed version is *identical* to the version in the folder where you are calling @rake uninstall@ from (this is so because the uninstall command needs to determin from the build directory what to actually uninstall).
+under the condition that the installed version is *identical* to the version in the folder where you are calling @rake uninstall@ from (this is so because the uninstall command needs to determine from the build directory what to actually uninstall).
 
 h4. Building the easy way (without ACE+TAO)
 
@@ -225,7 +221,7 @@ To install R2CORBA for JRuby you will need at least:
 
 h4. Installing JRuby R2CORBA
 
-Download the latest R2CORBA source package from the "File section":http://osportal.remedy.nl/projects/r2corba/files and unpack at a location of your choice.
+Download the latest R2CORBA source package from the "File section":https://github.com/RemedyIT/r2corba/releases and unpack at a location of your choice.
 Next we need a binary distribution of JacORB (check the documentation included with R2CORBA for supported versions) for which the simplest option is to download a binary distribution archive from the "JacORB site":http://www.jacorb.org.
 Create a @jacorb@ directory under the directory created from the unpacked R2CORBA archive and unpack the downloaded JacORB archive there creating @bin@, @lib, @etc@ and other subdirectories.
 
