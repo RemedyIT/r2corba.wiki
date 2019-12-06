@@ -87,7 +87,7 @@ In case you want to build the JRuby version of R2CORBA skip to the [[InstallR2CO
 Alternatively you could also install the source-only Gem ("Ruby" platform) and customize the automatic build process by providing specific build options to the @gem install@ command. This is described in the [[InstallR2CORBA#Custom-Gem-installation|Custom Gem installation]] paragraph.
 
 *IMPORTANT*: As described above RIDL is not included in any R2CORBA distribution packages anymore. The R2CORBA Gem lists the RIDL Gem as a dependency and will therefor automatically install the RIDL Gem as well. When building from a source package you will have to install RIDL yourself. 
-The way to do this is to install the RIDL Gem (see [[ridl:RIDL]]).
+The way to do this is to install the RIDL Gem (see "RIDL":https://github.com/RemedyIT/ridl).
 
 h3. Building from source
 
