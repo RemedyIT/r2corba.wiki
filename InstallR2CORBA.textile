@@ -32,25 +32,30 @@ Unfortunately this distribution since some time adds a platform specific check f
 To prevent R2CORBA users to have to install the actual RubyInstaller Devkit, R2CORBA provides a very small plugin gem that can be *temporarily* installed to allow installing the R2CORBA native extension without the need for the complete Devkit.
 
 In case r2corba gem installation as described above fails with a message like:
-<pre>
+```
 ERROR:  Error installing r2corba:
 	The 'r2corba' native gem requires installed build tools.
-</pre>
+```
 
 follow these next steps:
 
 * install the @r2corba_devkit@ gem
-<pre>
+
+```
 gem install r2corba_devkit
-</pre>
+```
+
 * install the @r2corba@ gem
-<pre>
+
+```
 gem install r2corba
-</pre>
+```
+
 * uninstall the @r2corba_devkit@ gem
-<pre>
+
+```
 gem uninstall r2corba_devkit
-</pre>
+```
 
 h4. RVM and R2CORBA Gem
 
@@ -71,12 +76,12 @@ Executing @r2corba --help@ will provide information about the options for this t
 Executing @r2corba test@ will run the full suite of included regression tests.
 
 The last lines of the output should tell you if the tests performed successfully or if any failures were detected like:
-<pre>
+```
 ...
 Finished tests in 31.667355s, 1.0421 tests/s, 0.0000 assertions/s.
 33 tests, 0 assertions, 0 failures, 0 errors, 0 skips
 ...
-</pre>
+```
 
 h2. Building R2CORBA
 
@@ -107,48 +112,52 @@ Most users building R2CORBA from source will simply use the R2CORBA, through Rak
 
 In this case you will need to download an ACE+TAO source distribution and unpack it in the default location. We recommend to download the latest release from the project's "github releases":https://github.com/DOCGroup/ACE_TAO/releases. Be sure to download a *Sources only* ACE+TAO package.
 When downloaded unpack under the ACE sub directory as follows (in the R2CORBA root):
-<pre>
+```
 $ mkdir ACE
 $ cd ACE
 $ tar -xzf <download location>/ACE+TAO-src-6.5.7.tar.gz
 $ cd ..
-</pre>
+```
 
 After successfully unpacking the ACE+TAO source you can configure the build as follows:
-<pre>
+```
 $ rake configure
-</pre>
+```
 
 This step configures the R2CORBA build environment for the build step.
 When this step has succeeded you can build the ACE+TAO libraries and the R2CORBA MRI extensions as follows:
-<pre>
+```
 $ rake build
-</pre>
+```
 
 This step first builds the ACE+TAO libraries, then builds the R2CORBA MRI extensions and finally compiles a number of core IDL files.
 When this step has successfully finished you are ready to test if everything works as expected. To validate an R2CORBA build (before installation) the package includes a number of regression tests under the test sub directory. These regression tests each test a certain aspect of the R2CORBA functionality. You can execute the tests as follows:
-<pre>
+```
 $ rake test
-</pre>
+```
 
 The last lines of the output should tell you if the tests performed successfully or if any failures were detected like:
-<pre>
+```
 ...
 Finished tests in 31.667355s, 1.0421 tests/s, 0.0000 assertions/s.
 33 tests, 0 assertions, 0 failures, 0 errors, 0 skips
 ...
-</pre>
+```
 
 If you are satisfied with the results of the test you can install R2CORBA as an integrated part of your Ruby installation as follows (be aware that on Linux special requirements may apply for installing; see below):
-<pre>
+
+```
 $ rake install
-</pre>
+```
+
 Unlike R2CORBA Gem installations an R2CORBA installation installed through the @rake install@ command will *not* include the suite of regression tests.
 
 You can uninstall an R2CORBA version installed through @rake install@ using the following command
-<pre>
+
+```
 $ rake uninstall
-</pre>
+```
+
 under the condition that the installed version is *identical* to the version in the folder where you are calling @rake uninstall@ from (this is so because the uninstall command needs to determine from the build directory what to actually uninstall).
 
 h4. Building the easy way (without ACE+TAO)
@@ -159,9 +168,9 @@ Obviously there is no need to download and unpack an ACE+TAO source distribution
 You do have to make sure that the ACE+TAO libraries and include files are in a place where the compiler can find them when compiling the R2CORBA MRI extension and where the extension can load them from when running R2CORBA code. When you have installed ACE+TAO in the default location for most systems (Windows is an exception here; see below) this should not be a problem but when you have installed in a non-default location you may have to set some additional environment variables and/or search paths. Also, the Rake commands need to be able to find the MPC @mwc.pl@ script through the system default search path.
 
 The configuration step is a little different from configuring with ACE+TAO. Configure the build as follows:
-<pre>
+```
 $ rake configure -- --without-tao
-</pre>
+```
 
 This instructs @rake build@ not to *build* the ACE+TAO libraries but rather just use existing ACE+TAO libraries on the system.
 
@@ -170,15 +179,15 @@ The remainder of the build and installation process is identical to building wit
 h4. Customizing build options
 
 Running @rake@ with arguments like
-<pre>
+```
 $ rake help
-</pre>
+```
 
 and
 
-<pre>
+```
 $ rake configure -- --help
-</pre>
+```
 
 will print information regarding the available commands and configuration options (see also "here":https://github.com/RemedyIT/r2corba/wiki/R2CPG_ApA_rake). We will not discuss all options here but merely the most often used ones:
 
@@ -195,9 +204,9 @@ Normally you do not change this as the script automatically sets this to the cor
 h4. Building on Linux
 
 Installation (and uninstallation) on Linux will often require @root@ access rights to be able to (un)install in system default locations. In this case acquire the appropriate password for your system and execute the (un)install command as follows:
-<pre>
+```
 $ sudo rake install
-</pre>
+```
 
 h4. Building on Windows
 
@@ -221,44 +230,42 @@ To install R2CORBA for JRuby you will need at least:
 
 h4. Installing JRuby R2CORBA
 
-Download the latest R2CORBA source package from the "File section":https://github.com/RemedyIT/r2corba/releases and unpack at a location of your choice.
-Next we need a binary distribution of JacORB (check the documentation included with R2CORBA for supported versions) for which the simplest option is to download a binary distribution archive from the "JacORB website":https://www.jacorb.org/.
-Create a @jacorb@ directory under the directory created from the unpacked R2CORBA archive and unpack the downloaded JacORB archive there creating @bin@, @lib, @etc@ and other subdirectories.
+Download the latest R2CORBA source package from the "File section":https://github.com/RemedyIT/r2corba/releases and unpack at a location of your choice. Next we need a binary distribution of JacORB (check the documentation included with R2CORBA for supported versions) for which the simplest option is to download a binary distribution archive from the "JacORB website":https://www.jacorb.org/. Create a @jacorb@ directory under the directory created from the unpacked R2CORBA archive and unpack the downloaded JacORB archive there creating @bin@, @lib, @etc@ and other subdirectories.
 
 After unpacking the archives move to the unpacked R2CORBA directory.
 In that directory configure R2CORBA as follows:
-<pre>
+```
 $ rake configure
-</pre>
+```
 
 When this step has succeeded you can 'build' the R2CORBA JRuby extension as follows:
 
-<pre>
+```
 $ rake build
-</pre>
+```
 
 This step prepares the R2CORBA JRuby extensions and compiles a number of core IDL files using the RIDL compiler.
 When this step has successfully finished you are ready to test if everything works as expected. To validate an R2CORBA build (before installation) the package includes a number of regression tests under the test sub directory.
 These regression tests each test a certain aspect of the R2CORBA functionality. You can execute the tests as follows:
 
-<pre>
+```
 $ rake test
-</pre>
+```
 
 The last lines of the output should tell you if the tests performed successfully or if any failures were detected like:
 
-<pre>
+```
 ...
 Finished tests in 31.667355s, 1.0421 tests/s, 0.0000 assertions/s.
 33 tests, 0 assertions, 0 failures, 0 errors, 0 skips
 ...
-</pre>
+```
 
 If you are satisfied with the results of the test you can install R2CORBA as an integrated part of your JRuby installation as follows (be aware that on Linux special requirements may apply for installing):
 
-<pre>
+```
 $ rake install
-</pre>
+```
 
 These instructions you can also find in the "INSTALL":https://github.com/RemedyIT/r2corba/blob/master/INSTALL.jruby file which is part of the unpacked files from the R2CORBA archive.
 
@@ -275,21 +282,21 @@ Lastly it is needed to provide the locations of ACE,TAO and MPC to the Gem insta
 For generation of makefiles for the R2CORBA extension it is necessary that the correct @mwc.pl@ file can be located at $ACE_ROOT/bin.
 
 The R2CORBA Gem could thus be custom installed on Linux with a command like:
-<pre>
+```
 $ gem install -- --without-taogem --aceroot=/usr/local/src/ACE_wrappers
-</pre>
+```
 
 or
 
-<pre>
+```
 $ ACE_ROOT=/usr/local/src/ACE_wrappers gem install -- --without-taogem
-</pre>
+```
 
 On Windows this could be achieved like:
 
-<pre>
+```
 > gem install --platform ruby -- --without-taogem --aceroot=C:/Develop/ACE_wrappers
-</pre>
+```
 
 *NOTE*: Be aware that these commands only provide the possibility to configure and build R2CORBA for pre-installed versions of TAO. For runtime execution it is required that the system is configured correctly such that the R2CORBA extension libraries are able find the necessary ACE and TAO shared libraries.
 
@@ -297,14 +304,14 @@ h4. JRuby Gem customization
 
 Installing the R2CORBA Gem for a pre-installed version of JacORB can be achieved in similar ways by forcing install of the source-only Gem and specifying a JacOrb home location as follows:
 
-<pre>
+```
 $ gem install --platform ruby -- --jacorb-home=/usr/lib/jacorb
-</pre>
+```
 
 or
 
-<pre>
+```
 $ JACORB_HOME=/usr/lib/jacorb gem install --platform ruby
-</pre>
+```
 
 Custom installation on Windows follows the same approach here.
