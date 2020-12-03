@@ -98,7 +98,7 @@ h3. Building from source
 
 In case you need or want to build R2CORBA for MRI/TAO from source you will need:
 * a supported C/C++ compiler (Windows:MingW-W64 x86_64 or i686 GCC >= 4.7.0; Linux:GCC 3.2+)
-* a perl interpreter (needed for makefile generation with the TAO MPC tool)
+* a perl interpreter (needed for makefile generation with the "MPC":https://github.com/DOCGroup/MPC tool)
 * some other tools depending on your platform (see below)
 
 In all cases make sure to carefully read the "INSTALL":https://github.com/RemedyIT/r2corba/blob/master/INSTALL file to get the very latest information. The INSTALL file will be unpacked in the root of the R2CORBA directory.
@@ -115,7 +115,7 @@ When downloaded unpack under the ACE sub directory as follows (in the R2CORBA ro
 ```
 $ mkdir ACE
 $ cd ACE
-$ tar -xzf <download location>/ACE+TAO-src-6.5.7.tar.gz
+$ tar -xzf <download location>/ACE+TAO-src-6.5.12.tar.gz
 $ cd ..
 ```
 
