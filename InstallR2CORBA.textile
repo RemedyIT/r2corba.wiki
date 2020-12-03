@@ -22,7 +22,7 @@ For the JRuby platform the Gem installs the required JacORB binaries, for the Wi
 
 The installed ORB binaries are installed locally with respect to the installed R2CORBA Gem (whether the Gem is system - or user installed) and should in no way conflict with any system installed ORB binaries.
 
-If you have successfully installed the R2CORBA Gem you can skip to the [[Your First Program|FirstProgram]] page.
+If you have successfully installed the R2CORBA Gem you can go to the [[Your First Program|FirstProgram]] page.
 
 h4. Windows and R2CORBA Gem
 
