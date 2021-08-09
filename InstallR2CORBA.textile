@@ -59,8 +59,7 @@ gem uninstall r2corba_devkit
 
 h4. RVM and R2CORBA Gem
 
-Installing the R2CORBA Gem requires Rake for configuring (and possibly building) the extension and therefor lists the Rake Gem as a dependency.
-On Linux when installing in a user environment which uses the *Ruby Version Manager* (RVM) in combination with RVM 'gemsets' this may cause problems since in the case of global gemsets for a certain Ruby version the extended Gem search path will not be properly propagated to the child processes running the Rake commands possibly resulting in installation failures because of not being able to find the required Rake Gem if this is installed in a global gemset.
+Installing the R2CORBA Gem requires Rake for configuring (and possibly building) the extension and therefor lists the Rake Gem as a dependency. On Linux when installing in a user environment which uses the *Ruby Version Manager* (RVM) in combination with RVM 'gemsets' this may cause problems since in the case of global gemsets for a certain Ruby version the extended Gem search path will not be properly propagated to the child processes running the Rake commands possibly resulting in installation failures because of not being able to find the required Rake Gem if this is installed in a global gemset.
 
 There are three possible ways to work around this problem:
 # install the R2CORBA Gem in the global gemset where the Rake Gem is installed
@@ -115,7 +114,7 @@ When downloaded unpack under the ACE sub directory as follows (in the R2CORBA ro
 ```
 $ mkdir ACE
 $ cd ACE
-$ tar -xzf <download location>/ACE+TAO-src-6.5.12.tar.gz
+$ tar -xzf <download location>/ACE+TAO-src-7.0.3.tar.gz
 $ cd ..
 ```
 
