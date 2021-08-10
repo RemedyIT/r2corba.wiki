@@ -84,7 +84,7 @@ Finished tests in 31.667355s, 1.0421 tests/s, 0.0000 assertions/s.
 
 h2. Building R2CORBA
 
-In case you downloaded an R2CORBA source package "here":https://github.com/RemedyIT/r2corba/releases and want to install for a Ruby MRI platform you need to explicitly build and install R2CORBA as described below in the [[InstallR2CORBA#Building-from-source|Building from source]] paragraph.
+In case you downloaded an R2CORBA source package "here":https://github.com/RemedyIT/r2corba/releases and want to install for a Ruby MRI platform you need to explicitly build and install R2CORBA as described below in the "Building from source":https://github.com/RemedyIT/r2corba/wiki/InstallR2CORBA#building-from-source paragraph.
 
 In case you want to build the JRuby version of R2CORBA skip to the "Building JRuby R2CORBA":https://github.com/RemedyIT/r2corba/wiki/InstallR2CORBA#building-jruby-r2corba paragraph.
 
