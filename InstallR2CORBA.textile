@@ -4,7 +4,7 @@ h2. Getting R2CORBA
 
 To install R2CORBA you first have to get the software somewhere.
 
-R2CORBA is currently distributed as a Ruby Gem through the Rubygems.org repository as well as source packages downloadable "here":https://github.com/RemedyIT/r2corba/releases. Both distribution packages do not include the RIDL compiler frontend code anymore as this has been split off as a separate component/product being used by multiple IDL compiler projects. RIDL is distributed as a Ruby Gem ("see also":https://github.com/RemedyIT/ridl).
+R2CORBA is currently distributed as a Ruby Gem through the Rubygems.org repository as well as source packages downloadable "here":https://github.com/RemedyIT/r2corba/releases. Both distribution packages do not include the RIDL compiler frontend code as this is available as a separate component being used by multiple IDL compiler projects. RIDL is distributed as a Ruby Gem ("see also":https://github.com/RemedyIT/ridl).
 
 h3. Installing R2CORBA Gem
 
